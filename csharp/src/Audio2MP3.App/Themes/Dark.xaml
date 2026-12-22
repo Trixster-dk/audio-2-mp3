@@ -1,0 +1,19 @@
+<ResourceDictionary xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+                    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+    <SolidColorBrush x:Key="AppBg" Color="#101722"/>
+    <SolidColorBrush x:Key="PanelBg" Color="#172131"/>
+    <SolidColorBrush x:Key="InputBg" Color="#0F1826"/>
+    <SolidColorBrush x:Key="TextFg" Color="#EAF2FF"/>
+    <SolidColorBrush x:Key="MutedFg" Color="#A6B4CC"/>
+    <SolidColorBrush x:Key="AccentBrush" Color="#5AA9FF"/>
+    <SolidColorBrush x:Key="AccentFg" Color="#08121F"/>
+    <SolidColorBrush x:Key="BorderBr" Color="#2B3B55"/>
+    <SolidColorBrush x:Key="HeaderBg" Color="#0B1220"/>
+    <SolidColorBrush x:Key="HeaderFg" Color="#EAF2FF"/>
+    <SolidColorBrush x:Key="HoverBg" Color="#22314A"/>
+    <SolidColorBrush x:Key="SelectBg" Color="#2A4A78"/>
+    <SolidColorBrush x:Key="DangerBrush" Color="#F0525A"/>
+    <SolidColorBrush x:Key="SuccessBrush" Color="#46C264"/>
+    <SolidColorBrush x:Key="WarnBrush" Color="#F2A93B"/>
+    <SolidColorBrush x:Key="ThumbBrush" Color="#3A4D6B"/>
+</ResourceDictionary>

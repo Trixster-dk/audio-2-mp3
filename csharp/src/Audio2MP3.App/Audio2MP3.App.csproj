@@ -1,0 +1,30 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net8.0-windows</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <UseWPF>true</UseWPF>
+    <AssemblyName>Audio2MP3</AssemblyName>
+    <RootNamespace>Audio2MP3</RootNamespace>
+    <ApplicationIcon>Assets\app.ico</ApplicationIcon>
+    <Version>1.1.1</Version>
+    <Product>Audio2MP3</Product>
+    <Company>Trixster</Company>
+    <Description>Convert audio to MP3</Description>
+    <Copyright>Trixster 2026</Copyright>
+    <SatelliteResourceLanguages>en</SatelliteResourceLanguages>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\Audio2MP3.Core\Audio2MP3.Core.csproj" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Resource Include="Assets\app.ico" />
+    <Resource Include="Assets\logo.png" />
+    <EmbeddedResource Include="Languages\*.json" LogicalName="lang.%(Filename)%(Extension)" />
+  </ItemGroup>
+
+</Project>

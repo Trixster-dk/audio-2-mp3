@@ -1,0 +1,36 @@
+Audio2MP3 Freeware License
+
+Copyright (c) 2026 Trixster
+
+Audio2MP3 (both the Python version and the C#/.NET version in this repository)
+is FREEWARE.
+
+WHAT THIS MEANS
+- It is free to use, for personal and commercial purposes. No payment, no
+  registration, no account.
+- It contains NO advertising, NO adware/spyware/toolbars and NO tracking. It
+  collects no data and sends nothing over the internet. The only thing it does
+  outside itself is to start your own copy of ffmpeg on your own computer.
+
+YOU MAY
+- Use, copy and share the program and its source, unmodified, as long as it
+  stays free of charge and this license file travels with it.
+- Read the source and change it for your own private use.
+
+YOU MAY NOT
+- Sell the program, or charge for it or for downloading it.
+- Bundle it with advertising, adware, toolbars or other unwanted software.
+- Publish modified versions under the name "Audio2MP3", or remove the credit
+  to the author.
+
+NO WARRANTY
+The program is provided "as is", without warranty of any kind. The author is
+not liable for any damage or data loss arising from its use. Always keep your
+original files; the program never changes or deletes them, but you use it at
+your own risk.
+
+THIRD-PARTY SOFTWARE
+ffmpeg is NOT included. It is a separate program by the FFmpeg project with its
+own license (LGPL/GPL, see https://ffmpeg.org/legal.html). You install it
+yourself. The C# version is built with .NET (MIT license) and, in the published
+single-file exe, contains the .NET runtime.
